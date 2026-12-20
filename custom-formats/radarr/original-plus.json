@@ -1,0 +1,21 @@
+{
+  "trash_id": "original-plus",
+  "trash_scores": {
+    "Series": 10,
+    "Anime": 10
+  },
+  "name": "Language: Include Original",
+  "includeCustomFormatWhenRenaming": false,
+  "specifications": [
+    {
+      "name": "Original Language",
+      "implementation": "LanguageSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": -2,
+        "exceptLanguage": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "trash_id": "esp-bonus",
+  "trash_scores": {
+    "Series": 2500,
+    "Anime": 50
+  },
+  "name": "ESP",
+  "includeCustomFormatWhenRenaming": true,
+  "specifications": [
+    {
+      "name": "Spanish",
+      "implementation": "LanguageSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": 3,
+        "exceptLanguage": false
+      }
+    },
+    {
+      "name": "Spanish title",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": "(?i)\\b(?:esp(?:añol)?|castellano?|spa(?:nish)?)\\b"
+      }
+    },
+    {
+      "name": "Private Trackers",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": "(?i)\\b(?:EMUWAREZ|torrentland|MACHETEKILLS|EMLHDTEAM|SPWEB|Whisky135|TSeD|divteam|TMd|unionfansub|A&C|BAPTISTERIO|HDZ|milnueve|T4Kd|TBd|LatTeam|torrentleech|torrenteros)\\b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "trash_id": "private-trackers",
+  "trash_scores": {
+    "Movies": 10001,
+    "Anime": 10001
+  },
+  "name": "Private Trackers",
+  "includeCustomFormatWhenRenaming": false,
+  "specifications": [
+    {
+      "name": "Private Trackers",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": "(?i)\\b(?:EMUWAREZ|torrentland|MACHETEKILLS|EMLHDTEAM|SPWEB|Whisky135|TSeD|divteam|TMd|unionfansub|A&C|BAPTISTERIO|HDZ|milnueve|T4Kd|TBd|LatTeam|torrentleech|torrenteros)\\b"
+      }
+    }
+  ]
+}

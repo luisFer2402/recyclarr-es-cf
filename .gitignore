@@ -7,3 +7,15 @@ logs/
 state/
 repositories/
 resources/
+*.lock
+*.db
+*.sqlite*
+
+# Backups / temporary files
+*.bak
+*.tmp
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
