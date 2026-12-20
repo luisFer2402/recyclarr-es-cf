@@ -1,0 +1,9 @@
+# Secretos
+secrets.yml
+
+# Archivos y repositorios generados por Recyclarr
+cache/
+logs/
+state/
+repositories/
+resources/
